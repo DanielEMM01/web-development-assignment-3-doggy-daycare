@@ -1,0 +1,262 @@
+/************* your name:
+
+INSTRUCTIONS:
+Comments starting with TO-DO have been included in this file to describe the needed styling: please translate these to the appropriate CSS declarations.
+
+Comments starting with TO-DO may be left in for reference or removed entirely: all other comments should be left as-is for ease of review.
+
+You are discouraged from changing any provided CSS.
+
+***** colour palette: *****
+- mustard yellow (used for header, footer, and buttons): #E5AF42
+- cornflower blue (used for hover states): #4278e5
+
+*/
+
+/************* site defaults *************/
+body {
+  width: 950px;
+  margin: 0 auto;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.5;
+}
+
+.flex {
+  display: flex;
+}
+
+/************* site-wide text styling *************/
+h1 {
+  font-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h2 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.large-text {
+  font-size: 24px;
+}
+
+.fake-button {
+  background-color: #e5af42;
+  text-align: center;
+  line-height: 3;
+  border: 1px solid black;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+main a:hover,
+footer a:hover,
+.fake-button:hover,
+.blue-hover:hover {
+  text-decoration: underline;
+}
+
+.fake-button:hover,
+.blue-hover:hover {
+  background-color: #4278e5;
+  color: white;
+  cursor: pointer;
+}
+
+/************* header/footer styling *************/
+header,
+footer {
+  background-color: #e5af42;
+}
+
+header {
+  height: 150px;
+  margin-bottom: 25px;
+}
+
+header img {
+  width: 100px;
+  height: 100px;
+  margin: 25px 0 25px 25px;
+}
+
+header a {
+  height: 150px;
+}
+
+header h1 {
+  width: calc(100% - 125px);
+}
+
+main {
+  margin-bottom: 50px;
+}
+
+footer {
+  height: 120px;
+  font-weight: 200;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 0;
+}
+
+/************* index page *************/
+.index > .flex:first-of-type {
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+
+.about-us {
+  width: 540px;
+}
+
+.about-us h2 {
+  line-height: 36px;
+  margin-bottom: 10px;
+}
+
+.about-us p {
+  margin-bottom: 12px;
+}
+
+.index > .flex:first-of-type img {
+  width: 330px;
+  height: auto;
+  display: block;
+  margin-top: 6px;
+}
+
+.index > .flex:last-of-type {
+  width: 700px;
+  margin: 0 auto;
+  justify-content: space-between;
+  align-items: center;
+  gap: 180px;
+}
+
+.index > .flex:last-of-type .fake-button {
+  width: 500px;
+}
+
+/************* bookings page *************/
+.booking {
+  width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 18px;
+}
+
+.booking h2 {
+  margin-bottom: 18px;
+}
+
+.booking p {
+  margin-bottom: 10px;
+}
+
+.booking ul {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 8px auto;
+  padding: 0;
+  list-style: none;
+  width: fit-content;
+}
+
+.booking li {
+  width: 34px;
+  border: 1px solid black;
+  text-align: center;
+  padding: 2px 0;
+  font-size: 14px;
+}
+
+.small-button {
+  border: 1px solid black;
+  padding: 2px 6px;
+  display: inline-block;
+  font-size: 14px;
+}
+
+.top-margin {
+  margin-top: 18px;
+  margin-bottom: 10px;
+}
+
+#clear-button {
+  width: 150px;
+  padding: 14px 0;
+  position: relative;
+  top: -10px;
+}
+
+.clicked {
+  background-color: #e5af42;
+}
+
+/************* contact page *************/
+.contact {
+  height: 420px;
+  margin: 0 auto;
+}
+
+.contact h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.contact form {
+  width: 500px;
+  margin: 0 auto;
+}
+
+.contact .flex {
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+}
+
+.contact label {
+  width: 150px;
+  text-align: right;
+}
+
+.contact input,
+.contact textarea,
+.contact button {
+  font-family: "Montserrat", sans-serif;
+  line-height: 24px;
+  font-size: 16px;
+  border: 1px solid black;
+  margin-bottom: 24px;
+}
+
+.contact input,
+.contact textarea {
+  width: 300px;
+}
+
+.contact textarea {
+  height: 150px;
+}
+
+.contact button {
+  width: 302px;
+  margin-left: 170px;
+  padding: 14px 0;
+}
